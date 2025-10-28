@@ -1,0 +1,66 @@
+body {
+  background-color: #24353F;   
+  font-family: 'Segoe UI', sans-serif;
+  color: #00bcd4;
+  min-height: 100vh;         
+  margin: 0;
+}
+
+.container-box {
+  background-color: #102733;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  padding: 30px;
+  width: 400px;
+  margin: 100px auto;
+  text-align: center;
+}
+
+.container-box h2 {
+  margin-bottom: 25px;
+  color: #00bcd4;
+}
+
+.form-control {
+  background-color: transparent;
+  border: 1px solid #00bcd4;
+  color: #fff;
+}
+
+.btn-custom {
+  border: 1px solid #00bcd4;
+  color: #00bcd4;
+  background: transparent;
+}
+
+.btn-custom:hover {
+  background-color: #00bcd4;
+  color: #fff;
+}
+
+.navbar {
+  background-color: #24353F; 
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Welcome box */
+.welcome-box {
+  background-color: #24353F; 
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+  padding: 50px;
+  border-radius: 10px;
+  text-align: center;
+  width: 400px;
+  margin: 150px auto;
+  color: #00bcd4;
+  border: 1px solid #00bcd4;
+}
+
+
+
+.welcomeback {
+
+    background-color: #102733;
+
+     min-height: 100vh; 
+}
